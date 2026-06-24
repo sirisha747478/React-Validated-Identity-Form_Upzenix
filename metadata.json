@@ -1,0 +1,8 @@
+{
+  "name": "User Registration",
+  "description": "A responsive React registration form with validation and routing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
