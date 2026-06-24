@@ -152,6 +152,4 @@ Add screenshots of:
 
 ---
 
-## Author
 
-Developed as part of the React Assignment – Introduction to React.
